@@ -1,0 +1,543 @@
+/* לכולם אותו */
+nav{
+    font-size: 170%;
+    color: #011cab;
+    background-color: white;
+    position: absolute;
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    margin: 0;
+    justify-content: space-evenly;
+
+}
+.logo{
+  width: 7.5vw;
+  margin: auto;
+  top: 2%;
+}
+video{
+  position: relative;
+  width: 100%;
+  height: 20%;
+  margin-top: 3.5%;
+  margin-right: 0;
+}
+.MAIN{
+  background-color: #0dc37e00;
+  box-shadow: none;
+}
+.textEnter
+{
+  position: relative;
+  bottom:23%;
+  text-align: center;
+}
+/*  */
+.contact:hover
+{
+  border-bottom: 0.5vw solid #d7054b;
+}
+
+.play:hover{
+  border-bottom: 0.5vw solid #3ea8ee;
+}
+.celebrate:hover{
+  border-bottom: 0.5vw solid #4cbd5b;
+}
+.waze:hover{
+  border-bottom: 0.5vw solid  #b789c5;
+}
+.store:hover{
+  border-bottom: 0.5vw solid  #ffc800;;
+}
+body{
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+button{
+  position: absolute;
+  left: 17%;
+  top: 5%;
+  height: 4%;
+  width: 7%;
+  background-color: #0dc37eb8;
+  color: white;
+  border-radius: 9%;
+  border: none;
+  box-shadow: 2px 2px 12px #7b7bff8c;
+  font-size: 96%;
+
+}
+@keyframes  buttonAnimationBlue{
+  100% {
+    transition-duration: 4s;
+    transition-behavior: normal;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in;
+    transition-delay: 0s;
+    transition-property: all;
+
+  }
+} 
+.play:hover{
+  animation-name:buttonAnimationBlue ;
+  animation-duration: 2s;
+}
+a{
+  text-decoration: none;
+}
+
+.messageIn {
+  display: flex;
+  position: relative;
+  align-items: center;
+  margin: 9%;
+  right: 9%;
+  text-align: right;
+}
+.message{
+  display: flex;
+  position: absolute;
+  align-items: center;
+  background: #fbd3026e;
+ margin:12%;
+  margin-top: 50px;
+  text-align: right;
+  
+}
+.picmen{
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  right: 4%;
+  top: 20%;
+}
+.phone{
+     right: 5%;
+     position: absolute;
+}
+.florPic{
+  position: absolute;
+  top: 240%;
+  width: 100%;
+  height: 90%;
+  }
+iframe{
+  width: 50%;
+  height: 90%;
+  border: none;
+  display: flex;
+  position: relative;
+  z-index: 9999;
+  margin: auto;
+  top: 35%;
+  left: 5%;
+}
+.bouttonFlors{
+  position: relative;
+  bottom: 60%;
+  left: 50%;
+  width: 4%;
+  color: white;
+  font-size: larger;
+  background-color: #c457e8;
+  border: outset;
+}
+.flors{
+  margin-top: 80%;
+    display: grid;
+    width: 90%;
+}
+.backgroundcolor{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+  top: 23%;
+}
+.stores{
+     display: grid;
+     align-items: center;
+     align-content: space-between;
+    justify-content: space-evenly;
+     justify-items: stretch;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: 40% 40%;
+}
+
+
+h1{
+  width: 100%;
+  height: 13vw;
+  position: relative;
+  margin-top: 6%;
+  background: #c66ee1;
+  text-align: center;
+  color: white;
+  font-size: 400%;
+  margin-top: 3%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+p ,b {
+ 
+  text-align: right;
+  margin-top: 3%;
+}
+.picBus{
+  position: relative;
+  margin-left: 40%;
+  margin-top: -13%;
+} 
+input {
+  background-color: #070708a6;
+    color: #dee6e7;
+    border-color: #8b658b0d #0c0a0b05 #042466 #0c0a0b08;
+    padding: 4%;
+    direction: rtl;
+}
+fieldset {
+  padding: 10%;
+  position: relative;
+  width: 34%;
+  top: 12vh;
+  background-color: #c66ee1b0;
+  margin: auto;
+  border-radius: 2%;
+  border: none;
+  box-shadow: 5px 5px 40px 15px #f479f9;
+  text-align: center;
+}
+form button {
+  font-size: xxx-large;
+  background-color: #54cacf00;
+  text-align: center;
+  top: 89%;
+  left: 45%;
+  box-shadow: none;
+}
+
+textarea {
+  background-color: #0c0a0ba8;
+    color: #edf6f7;
+    border-color: #042466;
+    padding: 6%;
+    direction: rtl;
+    border-radius: 10%;
+}
+legend{
+  position: absolute;
+  top: 2%;
+  width: 18%;
+  left: 41%;
+}
+span{
+  position: relative;
+    margin: 0;
+    text-align: center;
+}
+span img{
+  position: relative;
+    left: 37%;
+    margin-top: 6%;
+}
+span button{
+  position: relative;
+  width: 5%;
+  left: 20%;
+}
+a[href*="index"]{
+  position: relative;
+  margin-left: 1200%;
+  display: flex;
+  font-size: xx-large;
+  align-items: stretch;
+  justify-content: center;
+  align-content: stretch;
+  flex-wrap: wrap;
+  flex-direction: column-reverse;
+
+}
+input + table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+td, th {
+  position: relative;
+  border: 1px solid #d011b58a;
+  padding: 1%;
+}
+
+thead,tr:nth-child(even) {
+  background-color:  #c66ee1b0;
+}
+p + button{
+  position: relative;
+  background-color: #fc93ef;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: baseline;
+  left: 50%;
+  width: 7%;
+  font-size: x-large;
+}
+form h1,h2{
+  position: relative;
+  text-align: center;
+  margin-top: 3%;
+}
+.forPray{
+  position: relative;
+  display: inline-block;
+  direction: rtl;
+  left: 40%;
+}
+.lableForPray{
+  background-color: #c66ee1b0;
+  border-color: pink pink navajowhite;
+}
+select{
+  width: 19%;
+  border: inset;
+  position: relative;
+  background-color: #c66ee1b0;
+}
+input[type="checkbox"]
+{
+  position: relative;
+  left:4%;
+}
+  a[href*="pay"] {
+    position: relative;
+    top: 3000%;
+    font-size: xxx-large;
+    border: none;
+    left: 50%;
+}
+input[type="month"]{
+  position: relative;
+  left: 45%;
+  background-color: #c66ee1b0;
+  width: 7%;
+  padding: 1%;
+  border-color: pink pink navajowhite;
+
+}
+.input{
+  position: relative;
+    margin-top: 8%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 80%;
+    align-items: baseline;
+}
+#send{
+  position: relative;
+  margin-top: 5%;
+  box-shadow: none;
+}
+header + img  {
+  position: relative;
+  left: 33%;
+  margin-top: 5%;
+  width: 28%;
+}
+img + h1{
+  text-align: center;
+  color: white;
+}
+.bodyEnd{
+  background-color: black;
+}
+  .pictureKatzwfet {
+    display: grid;
+    position: relative;
+    margin-top: 7%;
+    grid-template-columns: 30% 40% 30%;
+    justify-items: center;
+    align-items: center;
+   
+}
+h3,h6{
+  text-align: right;
+}
+span h1{
+  color: black;
+}
+@media only screen and (max-width: 1024px){
+  video{
+    margin-top: 5%;
+  }
+  button{
+    top: 2%;
+    height: 3%;
+    width: 13%;
+    font-size: large;
+  }
+  h1{
+    height: auto;
+    margin-top: 6%;
+    font-size: 350%;
+    }
+    .textEnter{
+      font-size: larger;
+    }
+    .florPic{
+      top: 90%;
+    }
+    .bouttonFlors{
+      width: 5.8%;
+    color: white;
+    font-size: x-large;
+    }
+    iframe{
+      width: 60%;
+    height: 90%;
+    left: -1%;
+    }
+    .playText{
+      margin-top: 5.5%;
+    }
+    p{
+      text-align: center;
+    }
+    a[href*="index"] {
+      margin-left: 600%;
+    } 
+    .picBus{
+      margin-left: 30%;
+    margin-top: -12%;
+    width: 40%;
+    }
+   h6 + p{
+    position: relative;
+    left: 35%;
+    }
+    h3,h6{
+      text-align: center;
+      font-size: large;
+    }
+    fieldset{
+      padding: 17%;
+    }
+    Form button{
+      top: 84%;
+    }
+  }
+@media only screen and (max-width: 600px){
+  nav{
+    font-size: 100%;
+    text-align: center;
+     
+  }
+  button{
+    margin-left: -3%;
+    font-size: smaller;
+    width: 15%;
+    height: 5%;
+  }
+  .logo{
+    width: 15%;
+    margin-left: 40%;
+  }
+  video{
+
+    margin-top: 13%;
+  }
+  h1{
+    font-size: initial;
+    margin-top: 14%;
+  }
+  .message{
+    margin: 0;
+    font-size: small;
+  }
+.picmen{
+  width: 15%;
+  top: 5%;
+  right: 1%;
+}
+.phone{
+ 
+    top: 20%;
+    font-size: xx-small;
+    right: 2%;
+}
+.florPic{
+  top: 100%;
+}
+.bouttonFlors{
+  left: 10%;
+}
+.picBus{
+  margin-top: auto;
+  width: 100%;
+  margin-left: auto;
+}
+input{
+  width: 80%;
+}
+.forPray{
+  left: 0%;
+}
+a[href*="pay"] {
+   
+    font-size: 400%;
+    left: 40%;
+
+
+}
+fieldset{
+  padding: 3%;
+  height: 110vh;
+}
+h2{
+  margin-top: 19%;
+}
+textarea{
+  width: -webkit-fill-available;
+  margin-top: -11%;
+}
+
+
+.options{
+  position: relative;
+  margin-right: 1%;
+  
+}
+span img {
+  position: relative;
+  left: 5%;
+  margin-top: 19%;
+}
+#formsForPay{
+  position: relative;
+    margin-top: 17%;
+}
+span button {
+  width: auto;
+}
+.gifButton{
+  width: 400%;
+  margin-top: 100%;
+  margin-left: -60%;
+}
+.input{
+  margin-top: 20%;
+}
+header + img {
+
+  margin-top: 35%;
+  
+}
+.florPic{
+  opacity: 0;
+}
+ }
+ 
+
+
+

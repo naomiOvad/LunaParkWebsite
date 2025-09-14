@@ -1,0 +1,98 @@
+
+
+.container {
+    position: relative;
+    width: 30%;
+    margin-top: 5%;
+    margin-left: 2%;
+    border: outset;
+}
+
+.image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.MAIN{
+    background-color: #0dc37e00;
+    box-shadow: none;
+  }
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: .5s ease;
+    background-color:  #c66ee1b0;
+}
+
+.container:hover .overlay,.linksStyle {
+    opacity: 1;
+}
+
+.text {
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.all {
+    display: flex;
+    flex-wrap: wrap;
+}
+.linksStyle{
+    position: relative;
+    top: 75%;
+    left: 35%;
+    background-color: beige;
+    font-size: large;
+    border: outset;
+}
+.allPic{
+display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-template-rows: 20%;
+    flex-wrap: nowrap;
+    position: relative;
+    margin-top: 10%;
+}
+.container {
+    position: relative;
+    width: 30%;
+    margin-top: 5%;
+    margin-left: 2%;
+    border: outset;
+}
+@media only screen and (max-width: 1024px){
+    .container{
+        width: 100%;
+    }
+    .all{
+        display: grid;
+        margin-top: 5%;
+        grid-template-columns: 50% 50%;
+    }
+    }
+@media only screen and (max-width: 600px){
+.all{
+    margin-top: 10%;
+    display:flex;
+    flex-direction: column;
+}
+.container{
+    width: 95%;
+}
+.text{
+    font-size: 70%;
+}
+}
